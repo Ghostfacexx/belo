@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.example.nfcrelay.app-debug-31:/xml_apduservice.xml.flat",
+        "source": "com.example.nfcrelay.app-main-33:/xml/apduservice.xml"
+    },
+    {
+        "merged": "com.example.nfcrelay.app-debug-31:/layout_activity_main.xml.flat",
+        "source": "com.example.nfcrelay.app-main-33:/layout/activity_main.xml"
+    }
+]

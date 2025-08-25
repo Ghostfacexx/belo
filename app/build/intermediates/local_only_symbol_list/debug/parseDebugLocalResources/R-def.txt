@@ -1,0 +1,12 @@
+R_DEF: Internal format may change without notice
+local
+id connect
+id roleGroup
+id roleHce
+id roleReader
+id sessionId
+id status
+id url
+layout activity_main
+string app_name
+xml apduservice
